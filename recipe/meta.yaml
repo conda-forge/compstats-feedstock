@@ -1,5 +1,5 @@
 {% set name = "CompStats" %}
-{% set version = "0.2.1" %}
+{% set version = "0.3.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/compstats-{{ version }}.tar.gz
-  sha256: aa0500af12ee6e285b1ec13da87411e6093fee656f1e4a3329a6102af9e4ed0f
+  sha256: a24b3ed49aeea7559bc68f5fddf7e23a03cdd2c489ada1fa92360631872446be
 
 build:
   script: {{ PYTHON }} -m pip install . -vv
